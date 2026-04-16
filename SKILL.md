@@ -135,13 +135,13 @@ All commands use the Windows Python path discovered in Step 1.
 WIN_PYTHON="/mnt/c/Users/<username>/AppData/Local/Programs/Python/Python312/python.exe"
 
 # Send text message
-"$WIN_PYTHON" scripts/wechat_send.py --name "Contact Name" --message "Hello!"
+"$WIN_PYTHON" scripts/main.py --name "Contact Name" --message "Hello!"
 
 # Send image
-"$WIN_PYTHON" scripts/wechat_send.py --name "Contact Name" --image_path "C:\Users\me\photo.png"
+"$WIN_PYTHON" scripts/main.py --name "Contact Name" --image_path "C:\Users\me\photo.png"
 
 # Send both
-"$WIN_PYTHON" scripts/wechat_send.py --name "Contact Name" --message "Check this" --image_path "C:\Users\me\photo.png"
+"$WIN_PYTHON" scripts/main.py --name "Contact Name" --message "Check this" --image_path "C:\Users\me\photo.png"
 ```
 
 ### Screenshot
@@ -149,7 +149,7 @@ WIN_PYTHON="/mnt/c/Users/<username>/AppData/Local/Programs/Python/Python312/pyth
 Call `take_screenshot()` from Python, or add `--screenshot` support via the script:
 
 ```python
-from scripts.wechat_send import take_screenshot
+from scripts.main import take_screenshot
 path = take_screenshot("screen.png")
 ```
 

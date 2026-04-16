@@ -49,20 +49,20 @@ WECHAT_EXE_PATH=C:\ProgramData\Microsoft\Windows\Start Menu\Programs\WeChat\WeCh
 
 ```bash
 # Send a text message
-python scripts/wechat_send.py --name "Contact Name" --message "Hello!"
+python scripts/main.py --name "Contact Name" --message "Hello!"
 
 # Send an image
-python scripts/wechat_send.py --name "Contact Name" --image_path "C:\Users\me\photo.png"
+python scripts/main.py --name "Contact Name" --image_path "C:\Users\me\photo.png"
 
 # Send both
-python scripts/wechat_send.py --name "Contact Name" --message "Check this" --image_path "C:\Users\me\photo.png"
+python scripts/main.py --name "Contact Name" --message "Check this" --image_path "C:\Users\me\photo.png"
 ```
 
 From WSL:
 
 ```bash
 WIN_PYTHON="/mnt/c/Users/<username>/AppData/Local/Programs/Python/Python312/python.exe"
-"$WIN_PYTHON" scripts/wechat_send.py --name "张三" --message "你好"
+"$WIN_PYTHON" scripts/main.py --name "张三" --message "你好"
 ```
 
 ## API
@@ -76,7 +76,7 @@ WIN_PYTHON="/mnt/c/Users/<username>/AppData/Local/Programs/Python/Python312/pyth
 | `take_screenshot(save_path)` | Capture the screen and save to file |
 
 ```python
-from scripts.wechat_send import open_wechat, search_friend, send_message, take_screenshot
+from scripts.main import open_wechat, search_friend, send_message, take_screenshot
 
 open_wechat()
 search_friend("Alice")
