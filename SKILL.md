@@ -119,13 +119,13 @@ fi
 
 Do NOT proceed to Step 4 until this check passes.
 
-### Step 4: Verify WeChat Is Running
+### Step 4: Verify WeChat Is Visible
 
 ```bash
-powershell.exe -Command "Get-Process WeChat -ErrorAction SilentlyContinue | Select-Object Id"
+powershell.exe -Command "Get-Process Weixin,WeChat -ErrorAction SilentlyContinue | Select-Object Id"
 ```
 
-If no process is found, the script will launch WeChat automatically via the configured shortcut.
+If the process is running but the script reports "No visible WeChat/Weixin window found", **ask the user** to manually open the WeChat window (e.g. click the system tray icon). Do NOT attempt to open WeChat programmatically from an invisible/tray state — it is unreliable.
 
 ## Usage
 
